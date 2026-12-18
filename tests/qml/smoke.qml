@@ -352,7 +352,11 @@ Item {
                 stack.clear();
                 stack.push(Qt.resolvedUrl("../../src/ui/Days.qml"));
             }),
-            after(function() { expect("home", stack.depth, 1); }),
+            after(function() {
+                expect("home", stack.depth, 1);
+                // Home replaced the Days page
+                root.daysPage = stack.currentPage;
+            }),
             after(function() {
                 expect("accent readable (light)", contrast(app.accentTextColor, app.backgroundColor) >= 4.5, true);
                 app.theme.name = "Lomiri.Components.Themes.SuruDark";

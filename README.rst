@@ -126,6 +126,18 @@ The screenshots above are taken in the same image with the demo schedule
 
     $ make screenshots
 
+Translations
+~~~~~~~~~~~~
+
+The app has Catalan, German, Spanish, French and Dutch (``po/*.po``). Every
+build writes the template ``po/fosdem-qml.delijati.pot``. To add new texts to
+all languages and list what still needs a translation (needs gettext)::
+
+    $ make translations
+
+``make test`` fails if a language misses a text or if a translation loses a
+placeholder (``%1``) or an HTML tag.
+
 CI
 ~~
 

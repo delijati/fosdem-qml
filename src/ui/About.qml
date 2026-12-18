@@ -88,6 +88,7 @@ Page {
                 //TRANSLATORS: Here %1 is FOSDEM name (Should read as 'Official FOSDEM website')
                 text: i18n.tr("Official %1 website").arg("<a href='https://fosdem.org/'>FOSDEM</a>")
                 onLinkActivated: Qt.openUrlExternally(link)
+                linkColor: accentTextColor
                 horizontalAlignment: Text.Center
                 anchors.horizontalCenter: parent.horizontalCenter
             }
@@ -95,6 +96,7 @@ Page {
             Label {
                 text: i18n.tr("Source code available on <a href='https://github.com/delijati/fosdem-qml'>GitHub</a>")
                 onLinkActivated: Qt.openUrlExternally(link)
+                linkColor: accentTextColor
                 horizontalAlignment: Text.Center
                 anchors.horizontalCenter: parent.horizontalCenter
             }

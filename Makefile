@@ -23,7 +23,7 @@ DESKTOP_FLAGS = $(if $(NVIDIA),--nvidia,--no-nvidia)
 pull = if [ "$(CONTAINER_CMD)" = podman ] && ! podman image exists $(1); then \
 	echo "podman pull $(1) (before clickable, see Makefile)"; podman pull $(1); fi
 
-.PHONY: help install build desktop device logs review test smoke screenshots bump clean
+.PHONY: help install build desktop device logs review test smoke screenshots translations bump clean
 
 help:
 	@echo "make install    install clickable-ut with uv (also done by the first clickable target)"
@@ -35,6 +35,7 @@ help:
 	@echo "make test       python backend tests (pytest, Python 3.12)"
 	@echo "make smoke      QML smoke check in the 24.04 SDK image"
 	@echo "make screenshots  README screenshots into docs/screenshots (demo schedule)"
+	@echo "make translations  merge po/*.po with the template, list missing texts"
 	@echo "make bump [major|minor|patch]  new version: commit + tag (clean tree needed)"
 	@echo "make clean      remove build/"
 
@@ -69,6 +70,17 @@ smoke:
 
 screenshots:
 	tools/screenshots.sh
+
+# The template po/fosdem-qml.delijati.pot is written by every build
+# (make build or make desktop). This adds new texts to each language file
+# and lists the texts that still need a translation. Needs gettext.
+translations:
+	@for po in po/*.po; do \
+		msgmerge --quiet --no-fuzzy-matching --backup=none --update $$po po/fosdem-qml.delijati.pot || exit 1; \
+		missing=$$(msgattrib --untranslated --no-obsolete $$po | grep -c '^msgid "..*"'); \
+		echo "$$po: $$missing missing"; \
+		msgattrib --untranslated --no-obsolete $$po | sed -n 's/^msgid "\(..*\)"/    \1/p'; \
+	done
 
 # bump2version (.bumpversion.cfg) changes the version in the backend and the
 # manifest, commits and tags; "git push --follow-tags" publishes it.

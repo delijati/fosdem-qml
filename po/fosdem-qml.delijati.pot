@@ -61,13 +61,13 @@ msgstr ""
 msgid "Official %1 website"
 msgstr ""
 
-#: ../src/ui/About.qml:96
+#: ../src/ui/About.qml:97
 msgid ""
 "Source code available on <a href='https://github.com/delijati/fosdem-"
 "qml'>GitHub</a>"
 msgstr ""
 
-#: ../src/ui/About.qml:103
+#: ../src/ui/About.qml:105
 msgid "Powered by <b>PyOtherSide</b>"
 msgstr ""
 

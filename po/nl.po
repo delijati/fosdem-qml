@@ -18,19 +18,27 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.8\n"
 
-#: ../src/Main.qml:107
+#: ../src/Main.qml:134
 msgid "Error"
 msgstr "Foutmelding"
 
-#: ../src/Main.qml:108
-msgid "An error has occured: %1"
-msgstr "Er is een fout opgetreden: %1"
+#: ../src/Main.qml:135
+msgid "Something went wrong: %1"
+msgstr "Er is iets misgegaan: %1"
 
-#: ../src/Main.qml:115
+#: ../src/Main.qml:155
+msgid "Hide details"
+msgstr "Details verbergen"
+
+#: ../src/Main.qml:155
+msgid "Details"
+msgstr "Details"
+
+#: ../src/Main.qml:161
 msgid "Close"
 msgstr "Sluiten"
 
-#: ../src/ui/About.qml:10 ../src/ui/CommonHeader.qml:24
+#: ../src/ui/About.qml:10 ../src/ui/CommonHeader.qml:46
 msgid "About"
 msgstr "Over"
 
@@ -56,66 +64,66 @@ msgid "Official %1 website"
 msgstr "Officiële %1-website"
 
 #: ../src/ui/About.qml:96
-msgid ""
-"Source code available on <a href='https://github.com/delijati/fosdem-"
-"qml'>GitHub</a>"
-msgstr ""
-"De broncode is beschikbaar op <a href='https://github.com/delijati/fosdem-"
-"qml'>GitHub</a>"
+msgid "Source code available on <a href='https://github.com/delijati/fosdem-qml'>GitHub</a>"
+msgstr "De broncode is beschikbaar op <a href='https://github.com/delijati/fosdem-qml'>GitHub</a>"
 
 #: ../src/ui/About.qml:103
 msgid "Powered by <b>PyOtherSide</b>"
 msgstr "Aangedreven door <b>PyOtherSide</b>"
 
-#: ../src/ui/Checked.qml:9 ../src/ui/CommonHeader.qml:48
+#: ../src/ui/Checked.qml:9 ../src/ui/CommonHeader.qml:70
 msgid "Checked"
 msgstr "Aangekruist"
 
-#: ../src/ui/Checked.qml:43 ../src/ui/Now.qml:74 ../src/ui/Schedule.qml:32
-msgid "in"
-msgstr "over"
-
-#: ../src/ui/Checked.qml:68
+#: ../src/ui/Checked.qml:65
 msgid "No favorites yet"
 msgstr "Je hebt nog geen favorieten"
 
-#: ../src/ui/CommonHeader.qml:14
+#: ../src/ui/CommonHeader.qml:18
 msgid "Home"
 msgstr "Overzicht"
 
-#: ../src/ui/CommonHeader.qml:32 ../src/ui/Map.qml:10
+#: ../src/ui/CommonHeader.qml:28 ../src/ui/Search.qml:10
+msgid "Search"
+msgstr "Zoeken"
+
+#: ../src/ui/CommonHeader.qml:37 ../src/ui/Lecture.qml:217 ../src/ui/Notes.qml:11
+msgid "Notes"
+msgstr "Notities"
+
+#: ../src/ui/CommonHeader.qml:54 ../src/ui/Map.qml:10
 msgid "Map"
 msgstr "Kaart"
 
-#: ../src/ui/CommonHeader.qml:40 ../src/ui/Now.qml:9
+#: ../src/ui/CommonHeader.qml:62 ../src/ui/Now.qml:9 ../src/ui/Now.qml:102
 msgid "Now"
 msgstr "Nu"
 
-#: ../src/ui/CommonHeader.qml:56
+#: ../src/ui/CommonHeader.qml:78
 msgid "Import"
 msgstr "Importeren"
 
-#: ../src/ui/Days.qml:12
+#: ../src/ui/Days.qml:11
 msgid "Days"
 msgstr "Dagen"
 
-#: ../src/ui/Days.qml:102
+#: ../src/ui/Days.qml:121
 msgid "Empty database"
-msgstr "Databank wissen"
+msgstr "Lege databank"
 
-#: ../src/ui/DownloadDialog.qml:8 ../src/ui/DownloadDialog.qml:37
+#: ../src/ui/DownloadDialog.qml:8 ../src/ui/DownloadDialog.qml:57
 msgid "Download"
 msgstr "Downloaden"
 
 #: ../src/ui/DownloadDialog.qml:9
-msgid "Url of Fosdem Pentabarf XML:"
-msgstr "Url van Fosdem Pentabarf-xml:"
+msgid "Schedule URL (pretalx JSON or Pentabarf XML):"
+msgstr "Programma-url (pretalx JSON of Pentabarf XML):"
 
-#: ../src/ui/DownloadDialog.qml:15
-msgid "All 'Checked' entries will be deleted!"
-msgstr "Let op: alle aangekruiste items worden gewist!"
+#: ../src/ui/DownloadDialog.qml:43
+msgid "Download failed: %1"
+msgstr "Downloaden mislukt: %1"
 
-#: ../src/ui/DownloadDialog.qml:53
+#: ../src/ui/DownloadDialog.qml:84
 msgid "Cancel"
 msgstr "Annuleren"
 
@@ -123,53 +131,126 @@ msgstr "Annuleren"
 msgid "Lecture"
 msgstr "Lezing"
 
-#: ../src/ui/Lecture.qml:90
+#: ../src/ui/Lecture.qml:59
+msgid "Event page"
+msgstr "Evenementpagina"
+
+#: ../src/ui/Lecture.qml:61
+msgid "Feedback"
+msgstr "Feedback"
+
+#: ../src/ui/Lecture.qml:147
 msgid "Time"
 msgstr "Tijdstip"
 
-#: ../src/ui/Lecture.qml:111
+#: ../src/ui/Lecture.qml:168
 msgid "Room"
-msgstr "Kamer"
+msgstr "Zaal"
 
-#: ../src/ui/Lecture.qml:127
+#: ../src/ui/Lecture.qml:185
 msgid "Speaker"
 msgstr "Spreker"
 
-#: ../src/ui/Lecture.qml:158
-msgid "No lecture info"
-msgstr "Er is geen informatie beschikbaar"
+#: ../src/ui/Lecture.qml:236
+msgid "Edit note"
+msgstr "Notitie bewerken"
+
+#: ../src/ui/Lecture.qml:236
+msgid "Add note"
+msgstr "Notitie toevoegen"
+
+#: ../src/ui/Lecture.qml:242
+msgid "Links"
+msgstr "Links"
+
+#: ../src/ui/LectureListItem.qml:18
+msgid "Removed from schedule"
+msgstr "Uit het programma verwijderd"
+
+#: ../src/ui/LectureListItem.qml:20
+msgid "in"
+msgstr "in"
+
+#: ../src/ui/LectureListItem.qml:24
+msgid "Overlaps with: %1"
+msgstr "Overlapt met: %1"
 
 #: ../src/ui/Map.qml:21
 msgid "Click map to open in browser"
 msgstr "Druk om in de browser te bekijken"
 
+#: ../src/ui/NoteEdit.qml:24
+msgid "Note"
+msgstr "Notitie"
+
+#: ../src/ui/NoteEdit.qml:29
+msgid "Delete"
+msgstr "Verwijderen"
+
+#: ../src/ui/NoteEdit.qml:80
+msgid "Write your note"
+msgstr "Schrijf je notitie"
+
+#: ../src/ui/Notes.qml:60
+msgid "New note"
+msgstr "Nieuwe notitie"
+
+#: ../src/ui/Notes.qml:97
+msgid "No notes yet"
+msgstr "Nog geen notities"
+
 #: ../src/ui/Now.qml:25
 msgid "Show only marked:"
 msgstr "Alleen aangekruiste items tonen:"
 
-#: ../src/ui/Now.qml:99
-msgid "No lectures happening now"
-msgstr "Er zijn momenteel geen lezingen"
+#: ../src/ui/Now.qml:65
+msgid "ends now"
+msgstr "eindigt nu"
+
+#: ../src/ui/Now.qml:66
+msgid "ends in %1 min"
+msgstr "eindigt over %1 min"
+
+#: ../src/ui/Now.qml:68
+msgid "starts in %1 min"
+msgstr "begint over %1 min"
+
+#: ../src/ui/Now.qml:102
+msgid "Next up"
+msgstr "Hierna"
+
+#: ../src/ui/Now.qml:125
+msgid "No talks now or in the next hour"
+msgstr "Geen lezingen nu of in het komende uur"
 
 #: ../src/ui/Schedule.qml:9
 msgid "Schedule"
 msgstr "Programma"
 
-#: ../src/ui/Schedule.qml:57
+#: ../src/ui/Schedule.qml:62
 msgid "No schedule info"
 msgstr "Er is geen informatie beschikbaar"
+
+#: ../src/ui/Search.qml:27
+msgid "Title, speaker or topic"
+msgstr "Titel, spreker of onderwerp"
+
+#: ../src/ui/Search.qml:83
+msgid "No talks found"
+msgstr "Geen lezingen gevonden"
 
 #: ../src/ui/Track.qml:8
 msgid "Track"
 msgstr "Route"
 
-#: ../src/ui/Track.qml:68
+#: ../src/ui/Track.qml:33
+msgid "Other"
+msgstr "Overig"
+
+#: ../src/ui/Track.qml:58
 msgid "No track info"
 msgstr "Er is geen informatie beschikbaar"
 
 #: fosdem-qml.desktop.in.h:1
 msgid "fosdem-qml"
 msgstr "fosdem-qml"
-
-#~ msgid "Coordenates"
-#~ msgstr "Coördinaties"

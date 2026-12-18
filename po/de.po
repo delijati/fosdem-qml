@@ -17,122 +17,239 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 1.8.7.1\n"
 
-#: ../qml/Main.qml:95
+#: ../src/Main.qml:134
 msgid "Error"
 msgstr "Fehler"
 
-#: ../qml/Main.qml:99
-msgid "An error has occured: %1"
-msgstr "Es ist eine ausfgetreten: %1"
+#: ../src/Main.qml:135
+msgid "Something went wrong: %1"
+msgstr "Etwas ist schiefgelaufen: %1"
 
-#: ../qml/Main.qml:105
+#: ../src/Main.qml:155
+msgid "Hide details"
+msgstr "Details ausblenden"
+
+#: ../src/Main.qml:155
+msgid "Details"
+msgstr "Details"
+
+#: ../src/Main.qml:161
 msgid "Close"
 msgstr "Schliessen"
 
-#: ../qml/ui/Map.qml:9 ../qml/ui/BasePage.qml:46 ../qml/ui/CommonHeader.qml:28
-msgid "Map"
-msgstr "Karte"
-
-#: ../qml/ui/BasePage.qml:24 ../qml/ui/CommonHeader.qml:20
-msgid "Import"
-msgstr "Import"
-
-#: ../qml/ui/BasePage.qml:32 ../qml/ui/CommonHeader.qml:35
-#: ../qml/ui/Checked.qml:9
-msgid "Checked"
-msgstr "Ausgewählt"
-
-#: ../qml/ui/BasePage.qml:53 ../qml/ui/CommonHeader.qml:13
-#: ../qml/ui/About.qml:10
+#: ../src/ui/About.qml:10 ../src/ui/CommonHeader.qml:46
 msgid "About"
 msgstr "Über"
 
-#: ../qml/ui/MapHeader.qml:10
-msgid "Coordenates"
-msgstr ""
-
-#: ../qml/ui/DownloadDialog.qml:9 ../qml/ui/DownloadDialog.qml:34
-msgid "Download"
-msgstr "Herunterladen"
-
-#: ../qml/ui/DownloadDialog.qml:10
-msgid "Url of Fosdem Pentabarf XML:"
-msgstr "Fosdem Pentabarf XML Url:"
-
-#: ../qml/ui/DownloadDialog.qml:17
-msgid "All 'Checked' entries will be deleted!"
-msgstr "Alle 'Ausgewählten' Einträge werden gelöscht!"
-
-#: ../qml/ui/DownloadDialog.qml:48
-msgid "Cancel"
-msgstr "Abbrechen"
-
-#: ../qml/ui/Track.qml:10
-msgid "Track"
-msgstr ""
-
-#: ../qml/ui/Schedule.qml:9
-msgid "Schedule"
-msgstr ""
-
-#: ../qml/ui/Schedule.qml:31 ../qml/ui/Checked.qml:43
-msgid "in"
-msgstr ""
-
-#: ../qml/ui/Lecture.qml:9
-msgid "Lecture"
-msgstr ""
-
-#: ../qml/ui/Lecture.qml:86
-msgid "Time"
-msgstr ""
-
-#: ../qml/ui/Lecture.qml:107
-msgid "Room"
-msgstr ""
-
-#: ../qml/ui/Lecture.qml:123
-msgid "Speaker"
-msgstr ""
-
-#: ../qml/ui/About.qml:36
+#: ../src/ui/About.qml:41
 msgid "Fosdem QML"
 msgstr "Fosdem QML"
 
-#: ../qml/ui/About.qml:55
+#: ../src/ui/About.qml:64
 msgid "Version %1"
 msgstr "Version %1"
 
-#: ../qml/ui/About.qml:67
+#: ../src/ui/About.qml:76
 msgid "Author: Josip Delic"
 msgstr "Autor: Josip Delic"
 
-#: ../qml/ui/About.qml:73
+#: ../src/ui/About.qml:82
 msgid "Redesign: Joan CiberSheep"
-msgstr ""
+msgstr "Neugestaltung: Joan CiberSheep"
 
-#: ../qml/ui/About.qml:79
-msgid ""
-"Source code available on <a href='https://github.com/delijati/fosdem-"
-"qml'>GitHub</a>"
-msgstr ""
-"Quellcode verfÃ¼gbar auf <a href='https://github.com/delijati/fosdem-"
-"qml'>GitHub</a>"
+#. TRANSLATORS: Here %1 is FOSDEM name (Should read as 'Official FOSDEM website')
+#: ../src/ui/About.qml:89
+msgid "Official %1 website"
+msgstr "Offizielle %1-Website"
 
-#: ../qml/ui/About.qml:86
+#: ../src/ui/About.qml:96
+msgid "Source code available on <a href='https://github.com/delijati/fosdem-qml'>GitHub</a>"
+msgstr "Quellcode verfügbar auf <a href='https://github.com/delijati/fosdem-qml'>GitHub</a>"
+
+#: ../src/ui/About.qml:103
 msgid "Powered by <b>PyOtherSide</b>"
-msgstr ""
+msgstr "Betrieben mit <b>PyOtherSide</b>"
 
-#: ../qml/ui/Days.qml:10
+#: ../src/ui/Checked.qml:9 ../src/ui/CommonHeader.qml:70
+msgid "Checked"
+msgstr "Ausgewählt"
+
+#: ../src/ui/Checked.qml:65
+msgid "No favorites yet"
+msgstr "Noch keine Favoriten"
+
+#: ../src/ui/CommonHeader.qml:18
+msgid "Home"
+msgstr "Start"
+
+#: ../src/ui/CommonHeader.qml:28 ../src/ui/Search.qml:10
+msgid "Search"
+msgstr "Suche"
+
+#: ../src/ui/CommonHeader.qml:37 ../src/ui/Lecture.qml:217 ../src/ui/Notes.qml:11
+msgid "Notes"
+msgstr "Notizen"
+
+#: ../src/ui/CommonHeader.qml:54 ../src/ui/Map.qml:10
+msgid "Map"
+msgstr "Karte"
+
+#: ../src/ui/CommonHeader.qml:62 ../src/ui/Now.qml:9 ../src/ui/Now.qml:102
+msgid "Now"
+msgstr "Jetzt"
+
+#: ../src/ui/CommonHeader.qml:78
+msgid "Import"
+msgstr "Import"
+
+#: ../src/ui/Days.qml:11
 msgid "Days"
-msgstr ""
+msgstr "Tage"
+
+#: ../src/ui/Days.qml:121
+msgid "Empty database"
+msgstr "Leere Datenbank"
+
+#: ../src/ui/DownloadDialog.qml:8 ../src/ui/DownloadDialog.qml:57
+msgid "Download"
+msgstr "Herunterladen"
+
+#: ../src/ui/DownloadDialog.qml:9
+msgid "Schedule URL (pretalx JSON or Pentabarf XML):"
+msgstr "Programm-URL (pretalx JSON oder Pentabarf XML):"
+
+#: ../src/ui/DownloadDialog.qml:43
+msgid "Download failed: %1"
+msgstr "Download fehlgeschlagen: %1"
+
+#: ../src/ui/DownloadDialog.qml:84
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: ../src/ui/Lecture.qml:9
+msgid "Lecture"
+msgstr "Vortrag"
+
+#: ../src/ui/Lecture.qml:59
+msgid "Event page"
+msgstr "Vortragsseite"
+
+#: ../src/ui/Lecture.qml:61
+msgid "Feedback"
+msgstr "Feedback"
+
+#: ../src/ui/Lecture.qml:147
+msgid "Time"
+msgstr "Zeit"
+
+#: ../src/ui/Lecture.qml:168
+msgid "Room"
+msgstr "Raum"
+
+#: ../src/ui/Lecture.qml:185
+msgid "Speaker"
+msgstr "Sprecher"
+
+#: ../src/ui/Lecture.qml:236
+msgid "Edit note"
+msgstr "Notiz bearbeiten"
+
+#: ../src/ui/Lecture.qml:236
+msgid "Add note"
+msgstr "Notiz hinzufügen"
+
+#: ../src/ui/Lecture.qml:242
+msgid "Links"
+msgstr "Links"
+
+#: ../src/ui/LectureListItem.qml:18
+msgid "Removed from schedule"
+msgstr "Aus dem Programm entfernt"
+
+#: ../src/ui/LectureListItem.qml:20
+msgid "in"
+msgstr "in"
+
+#: ../src/ui/LectureListItem.qml:24
+msgid "Overlaps with: %1"
+msgstr "Überschneidet sich mit: %1"
+
+#: ../src/ui/Map.qml:21
+msgid "Click map to open in browser"
+msgstr "Karte antippen, um sie im Browser zu öffnen"
+
+#: ../src/ui/NoteEdit.qml:24
+msgid "Note"
+msgstr "Notiz"
+
+#: ../src/ui/NoteEdit.qml:29
+msgid "Delete"
+msgstr "Löschen"
+
+#: ../src/ui/NoteEdit.qml:80
+msgid "Write your note"
+msgstr "Notiz schreiben"
+
+#: ../src/ui/Notes.qml:60
+msgid "New note"
+msgstr "Neue Notiz"
+
+#: ../src/ui/Notes.qml:97
+msgid "No notes yet"
+msgstr "Noch keine Notizen"
+
+#: ../src/ui/Now.qml:25
+msgid "Show only marked:"
+msgstr "Nur ausgewählte zeigen:"
+
+#: ../src/ui/Now.qml:65
+msgid "ends now"
+msgstr "endet jetzt"
+
+#: ../src/ui/Now.qml:66
+msgid "ends in %1 min"
+msgstr "endet in %1 Min."
+
+#: ../src/ui/Now.qml:68
+msgid "starts in %1 min"
+msgstr "beginnt in %1 Min."
+
+#: ../src/ui/Now.qml:102
+msgid "Next up"
+msgstr "Als Nächstes"
+
+#: ../src/ui/Now.qml:125
+msgid "No talks now or in the next hour"
+msgstr "Keine Vorträge jetzt oder in der nächsten Stunde"
+
+#: ../src/ui/Schedule.qml:9
+msgid "Schedule"
+msgstr "Programm"
+
+#: ../src/ui/Schedule.qml:62
+msgid "No schedule info"
+msgstr "Keine Programmdaten"
+
+#: ../src/ui/Search.qml:27
+msgid "Title, speaker or topic"
+msgstr "Titel, Sprecher oder Thema"
+
+#: ../src/ui/Search.qml:83
+msgid "No talks found"
+msgstr "Keine Vorträge gefunden"
+
+#: ../src/ui/Track.qml:8
+msgid "Track"
+msgstr "Track"
+
+#: ../src/ui/Track.qml:33
+msgid "Other"
+msgstr "Sonstige"
+
+#: ../src/ui/Track.qml:58
+msgid "No track info"
+msgstr "Keine Track-Daten"
 
 #: fosdem-qml.desktop.in.h:1
 msgid "fosdem-qml"
-msgstr ""
-
-#~ msgid "Type url of Fosdem Pentabarf XML:"
-#~ msgstr "Fosdem Pentabarf XML:"
-
-#~ msgid "Tracks"
-#~ msgstr "Tracks"
+msgstr "fosdem-qml"

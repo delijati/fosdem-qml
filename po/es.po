@@ -17,87 +17,239 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: .ubuntu-sdk-deploy/Main.qml:121 Main.qml:120
+#: ../src/Main.qml:134
 msgid "Error"
 msgstr "Error"
 
-#: .ubuntu-sdk-deploy/Main.qml:125 Main.qml:124
-#, qt-format
-msgid "An error has occured: %1"
-msgstr "Un error ha ocurrido: %1"
+#: ../src/Main.qml:135
+msgid "Something went wrong: %1"
+msgstr "Algo salió mal: %1"
 
-#: .ubuntu-sdk-deploy/Main.qml:131 Main.qml:130
+#: ../src/Main.qml:155
+msgid "Hide details"
+msgstr "Ocultar detalles"
+
+#: ../src/Main.qml:155
+msgid "Details"
+msgstr "Detalles"
+
+#: ../src/Main.qml:161
 msgid "Close"
 msgstr "Cerrar"
 
-#: .ubuntu-sdk-deploy/ui/BasePage.qml:24 ui/BasePage.qml:24
-msgid "Import"
-msgstr "Importar"
-
-#: .ubuntu-sdk-deploy/ui/BasePage.qml:32 ui/BasePage.qml:32
-msgid "Checked"
-msgstr "Marcado"
-
-#: .ubuntu-sdk-deploy/ui/BasePage.qml:46 ui/BasePage.qml:46 ui/Map.qml:6
-msgid "Map"
-msgstr "Mapa"
-
-#: .ubuntu-sdk-deploy/ui/BasePage.qml:53 .ubuntu-sdk-deploy/ui/About.qml:7
-#: ui/BasePage.qml:53 ui/About.qml:7
+#: ../src/ui/About.qml:10 ../src/ui/CommonHeader.qml:46
 msgid "About"
 msgstr "Acerca de"
 
-#: .ubuntu-sdk-deploy/ui/DownloadDialog.qml:9
-#: .ubuntu-sdk-deploy/ui/DownloadDialog.qml:34 ui/DownloadDialog.qml:9
-#: ui/DownloadDialog.qml:50
-msgid "Download"
-msgstr "Descargar"
+#: ../src/ui/About.qml:41
+msgid "Fosdem QML"
+msgstr "Fosdem QML"
 
-#: .ubuntu-sdk-deploy/ui/DownloadDialog.qml:10
-msgid "Type url of Fosdem Pentabarf XML:"
-msgstr "Introduzca la url de Fosdem Pentabarf XML:"
-
-#: .ubuntu-sdk-deploy/ui/DownloadDialog.qml:45 ui/DownloadDialog.qml:42
-msgid "Cancel"
-msgstr "Cancelar"
-
-#: .ubuntu-sdk-deploy/ui/About.qml:50 ui/About.qml:50
-#, qt-format
+#: ../src/ui/About.qml:64
 msgid "Version %1"
 msgstr "Versión %1"
 
-#: .ubuntu-sdk-deploy/ui/About.qml:62 ui/About.qml:62
+#: ../src/ui/About.qml:76
 msgid "Author: Josip Delic"
 msgstr "Autor: Josip Delic"
 
-#: .ubuntu-sdk-deploy/ui/About.qml:68 ui/About.qml:68
-msgid ""
-"Source code available on <a href='https://github.com/delijati/fosdem-"
-"qml'>GitHub</a>"
-msgstr ""
-"Código fuente disponible en <a href='https://github.com/delijati/fosdem-"
-"qml'>GitHub</a>"
+#: ../src/ui/About.qml:82
+msgid "Redesign: Joan CiberSheep"
+msgstr "Rediseño: Joan CiberSheep"
 
-#: .ubuntu-sdk-deploy/ui/About.qml:75 ui/About.qml:75
+#. TRANSLATORS: Here %1 is FOSDEM name (Should read as 'Official FOSDEM website')
+#: ../src/ui/About.qml:89
+msgid "Official %1 website"
+msgstr "Sitio web oficial de %1"
+
+#: ../src/ui/About.qml:96
+msgid "Source code available on <a href='https://github.com/delijati/fosdem-qml'>GitHub</a>"
+msgstr "Código fuente disponible en <a href='https://github.com/delijati/fosdem-qml'>GitHub</a>"
+
+#: ../src/ui/About.qml:103
 msgid "Powered by <b>PyOtherSide</b>"
 msgstr "Propulsado por <b>PyOtherSide</b>"
 
-#: ui/Lecture.qml:8
+#: ../src/ui/Checked.qml:9 ../src/ui/CommonHeader.qml:70
+msgid "Checked"
+msgstr "Marcado"
+
+#: ../src/ui/Checked.qml:65
+msgid "No favorites yet"
+msgstr "Aún no hay favoritos"
+
+#: ../src/ui/CommonHeader.qml:18
+msgid "Home"
+msgstr "Inicio"
+
+#: ../src/ui/CommonHeader.qml:28 ../src/ui/Search.qml:10
+msgid "Search"
+msgstr "Buscar"
+
+#: ../src/ui/CommonHeader.qml:37 ../src/ui/Lecture.qml:217 ../src/ui/Notes.qml:11
+msgid "Notes"
+msgstr "Notas"
+
+#: ../src/ui/CommonHeader.qml:54 ../src/ui/Map.qml:10
+msgid "Map"
+msgstr "Mapa"
+
+#: ../src/ui/CommonHeader.qml:62 ../src/ui/Now.qml:9 ../src/ui/Now.qml:102
+msgid "Now"
+msgstr "Ahora"
+
+#: ../src/ui/CommonHeader.qml:78
+msgid "Import"
+msgstr "Importar"
+
+#: ../src/ui/Days.qml:11
+msgid "Days"
+msgstr "Días"
+
+#: ../src/ui/Days.qml:121
+msgid "Empty database"
+msgstr "Base de datos vacía"
+
+#: ../src/ui/DownloadDialog.qml:8 ../src/ui/DownloadDialog.qml:57
+msgid "Download"
+msgstr "Descargar"
+
+#: ../src/ui/DownloadDialog.qml:9
+msgid "Schedule URL (pretalx JSON or Pentabarf XML):"
+msgstr "URL del programa (pretalx JSON o Pentabarf XML):"
+
+#: ../src/ui/DownloadDialog.qml:43
+msgid "Download failed: %1"
+msgstr "Error en la descarga: %1"
+
+#: ../src/ui/DownloadDialog.qml:84
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: ../src/ui/Lecture.qml:9
 msgid "Lecture"
 msgstr "Conferencia"
 
-#: ui/DownloadDialog.qml:10
-msgid "Url of Fosdem Pentabarf XML:"
-msgstr "Url de Fosdem Pentabarf XML:"
+#: ../src/ui/Lecture.qml:59
+msgid "Event page"
+msgstr "Página del evento"
 
-#: ui/DownloadDialog.qml:17
-msgid "All 'Checked' entries will be deleted!"
-msgstr "¡Todas las entradas 'marcadas' serán borradas!"
+#: ../src/ui/Lecture.qml:61
+msgid "Feedback"
+msgstr "Opinión"
 
-#: ui/Track.qml:9
-msgid "Tracks"
-msgstr "Sesiones"
+#: ../src/ui/Lecture.qml:147
+msgid "Time"
+msgstr "Hora"
 
-#: ui/About.qml:30
-msgid "Fosdem QML"
-msgstr "Fosdem QML" 
+#: ../src/ui/Lecture.qml:168
+msgid "Room"
+msgstr "Sala"
+
+#: ../src/ui/Lecture.qml:185
+msgid "Speaker"
+msgstr "Ponente"
+
+#: ../src/ui/Lecture.qml:236
+msgid "Edit note"
+msgstr "Editar nota"
+
+#: ../src/ui/Lecture.qml:236
+msgid "Add note"
+msgstr "Añadir nota"
+
+#: ../src/ui/Lecture.qml:242
+msgid "Links"
+msgstr "Enlaces"
+
+#: ../src/ui/LectureListItem.qml:18
+msgid "Removed from schedule"
+msgstr "Eliminado del programa"
+
+#: ../src/ui/LectureListItem.qml:20
+msgid "in"
+msgstr "en"
+
+#: ../src/ui/LectureListItem.qml:24
+msgid "Overlaps with: %1"
+msgstr "Se solapa con: %1"
+
+#: ../src/ui/Map.qml:21
+msgid "Click map to open in browser"
+msgstr "Toca el mapa para abrirlo en el navegador"
+
+#: ../src/ui/NoteEdit.qml:24
+msgid "Note"
+msgstr "Nota"
+
+#: ../src/ui/NoteEdit.qml:29
+msgid "Delete"
+msgstr "Eliminar"
+
+#: ../src/ui/NoteEdit.qml:80
+msgid "Write your note"
+msgstr "Escribe tu nota"
+
+#: ../src/ui/Notes.qml:60
+msgid "New note"
+msgstr "Nueva nota"
+
+#: ../src/ui/Notes.qml:97
+msgid "No notes yet"
+msgstr "Aún no hay notas"
+
+#: ../src/ui/Now.qml:25
+msgid "Show only marked:"
+msgstr "Mostrar solo marcados:"
+
+#: ../src/ui/Now.qml:65
+msgid "ends now"
+msgstr "termina ahora"
+
+#: ../src/ui/Now.qml:66
+msgid "ends in %1 min"
+msgstr "termina en %1 min"
+
+#: ../src/ui/Now.qml:68
+msgid "starts in %1 min"
+msgstr "empieza en %1 min"
+
+#: ../src/ui/Now.qml:102
+msgid "Next up"
+msgstr "A continuación"
+
+#: ../src/ui/Now.qml:125
+msgid "No talks now or in the next hour"
+msgstr "No hay charlas ahora ni en la próxima hora"
+
+#: ../src/ui/Schedule.qml:9
+msgid "Schedule"
+msgstr "Programa"
+
+#: ../src/ui/Schedule.qml:62
+msgid "No schedule info"
+msgstr "Sin información del programa"
+
+#: ../src/ui/Search.qml:27
+msgid "Title, speaker or topic"
+msgstr "Título, ponente o tema"
+
+#: ../src/ui/Search.qml:83
+msgid "No talks found"
+msgstr "No se encontraron charlas"
+
+#: ../src/ui/Track.qml:8
+msgid "Track"
+msgstr "Temática"
+
+#: ../src/ui/Track.qml:33
+msgid "Other"
+msgstr "Otros"
+
+#: ../src/ui/Track.qml:58
+msgid "No track info"
+msgstr "Sin información de la temática"
+
+#: fosdem-qml.desktop.in.h:1
+msgid "fosdem-qml"
+msgstr "fosdem-qml"
