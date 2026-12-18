@@ -1,0 +1,260 @@
+{
+ "$schema": "https://c3voc.de/schedule/schema.json",
+ "generator": {
+  "name": "pretalx",
+  "version": "2025.1.0"
+ },
+ "schedule": {
+  "url": "https://pretalx.fosdem.org/fosdem-2027/schedule/",
+  "version": null,
+  "base_url": "https://pretalx.fosdem.org",
+  "conference": {
+   "acronym": "fosdem-2027",
+   "title": "FOSDEM 2027",
+   "start": "2027-01-30",
+   "end": "2027-01-31",
+   "daysCount": 2,
+   "timeslot_duration": "00:05",
+   "time_zone_name": "Europe/Brussels",
+   "colors": {
+    "primary": "#9c3381"
+   },
+   "rooms": [
+    {
+     "name": "janson",
+     "slug": "322-janson",
+     "guid": "dedeea4f-a0d4-5166-a8d0-9f4711f3bee5",
+     "description": "Janson",
+     "capacity": 1415
+    },
+    {
+     "name": "aw1126",
+     "slug": "307-aw1126",
+     "guid": "25088d33-a273-528f-9c8e-31ce8a838538",
+     "description": "AW1.126",
+     "capacity": 82
+    },
+    {
+     "name": "h1302",
+     "slug": "314-h1302",
+     "guid": "083487d2-197b-5d1f-ab2b-2e78455bb6bb",
+     "description": "H.1302 (Depage)",
+     "capacity": 206
+    }
+   ],
+   "tracks": [
+    {
+     "name": "Main Track",
+     "slug": "main",
+     "color": "#dd0000",
+     "type": "maintrack",
+     "cfp_url": "",
+     "on_website": true
+    },
+    {
+     "name": "eBPF",
+     "slug": "ebpf",
+     "color": "#6F42C1",
+     "type": "devroom",
+     "cfp_url": "https://ebpf.io/fosdem-2027.html",
+     "on_website": true
+    },
+    {
+     "name": "Open Research",
+     "slug": "open-research",
+     "color": "#6f42c1",
+     "type": "devroom",
+     "cfp_url": "https://research-fosdem.github.io/",
+     "on_website": true
+    }
+   ],
+   "days": [
+    {
+     "index": 1,
+     "date": "2027-01-30",
+     "day_start": "2027-01-30T04:00:00+01:00",
+     "day_end": "2027-01-31T03:59:00+01:00",
+     "rooms": {
+      "janson": [
+       {
+        "guid": "01bf9f29-fc02-5acc-ba5b-6a82405f8e46",
+        "code": "ECYXKH",
+        "id": 13562,
+        "logo": null,
+        "date": "2027-01-30T09:30:00+01:00",
+        "start": "09:30",
+        "duration": "00:20",
+        "room": "janson",
+        "slug": "fosdem-2027-13562-welcome-to-fosdem-2027",
+        "url": "https://pretalx.fosdem.org/fosdem-2027/talk/ECYXKH/",
+        "title": "Welcome to FOSDEM 2027",
+        "subtitle": "",
+        "track": "Main Track",
+        "type": "Talk",
+        "language": "en",
+        "abstract": "FOSDEM welcome and opening talk.",
+        "description": null,
+        "recording_license": "",
+        "do_not_record": false,
+        "persons": [
+         {
+          "code": "37RA83",
+          "name": "FOSDEM Staff",
+          "avatar": null,
+          "biography": null,
+          "public_name": "FOSDEM Staff",
+          "guid": "84c3b112-2a81-5734-96bc-625074cc8b15",
+          "url": "https://pretalx.fosdem.org/fosdem-2027/speaker/37RA83/"
+         }
+        ],
+        "links": [],
+        "feedback_url": "https://pretalx.fosdem.org/fosdem-2027/talk/ECYXKH/feedback/",
+        "origin_url": "https://pretalx.fosdem.org/fosdem-2027/talk/ECYXKH/",
+        "attachments": []
+       }
+      ],
+      "aw1126": [
+       {
+        "guid": "50d99972-eeeb-5556-84f9-0a8fcda362d6",
+        "code": "U8J8MX",
+        "id": 11365,
+        "logo": null,
+        "date": "2027-01-30T16:30:00+01:00",
+        "start": "16:30",
+        "duration": "00:15",
+        "room": "aw1126",
+        "slug": "fosdem-2027-11365-discoverability-of-open-research-software-with-publiccode-yml",
+        "url": "https://pretalx.fosdem.org/fosdem-2027/talk/U8J8MX/",
+        "title": "Discoverability of open research software with publiccode.yml",
+        "subtitle": "",
+        "track": "Open Research",
+        "type": "Talk",
+        "language": "en",
+        "abstract": "Can research software be useful in public administration? Yes! Software originally developed as part of research projects has since been adopted by public services in many areas. Examples include traffic planning ([SUMO](https://eclipse.dev/sumo/docs), developed at the German Aerospace Center and used to simulate traffic in Berlin) and environmental protection and coastal management ([Delft3D](https://my.deltares.nl/en/web/delft3d), developed by Dutch water research institutes).\r\n\r\nChoosing and deploying software in public administration is, for good reasons, a regulated process. But how can public administrations discover research software and assess whether it is suitable for their needs?\r\n\r\nOne possible answer is [publiccode.yml](https://github.com/publiccodeyml/publiccode.yml), an open, machine-readable metadata standard originally developed for software created by or for public administrations. It helps make software discoverable and reusable through automated catalogues and is already used by initiatives such as the [EU Open Source Solutions Catalogue](https://interoperable-europe.ec.europa.eu/eu-oss-catalogue/about). Commercial software providers have also adopted the format, including OpenProject, which offers open-source project management software tailored to public administrations.\r\n\r\nIn this lightning talk, we want to start a discussion about whether and how publiccode.yml could be adopted by research software projects. Could it help research software reach new users, improve its sustainability and reuse, and make a stronger case for long-term funding?",
+        "description": null,
+        "recording_license": "",
+        "do_not_record": false,
+        "persons": [
+         {
+          "code": "3Z3HVJ",
+          "name": "Aleksandra Pawlik",
+          "avatar": null,
+          "biography": null,
+          "public_name": "Aleksandra Pawlik",
+          "guid": "0677e12e-be9c-59b1-9c7c-cd545ded6a33",
+          "url": "https://pretalx.fosdem.org/fosdem-2027/speaker/3Z3HVJ/"
+         }
+        ],
+        "links": [
+         {
+          "title": "Publiccode.yml GitHub repository",
+          "url": "https://github.com/publiccodeyml/publiccode.yml",
+          "type": "related"
+         },
+         {
+          "title": "Proposal to extend publiccode.yml with faceted classification, supply chain references, and credit/usage/funding registry discovery.",
+          "url": "https://codeberg.org/open-source-ecosystem/publiccode-metadata",
+          "type": "related"
+         },
+         {
+          "title": "European Comission Open Source Observatory (OSOR)",
+          "url": "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/news/publiccodeyml-and-public-sector-open-source-software",
+          "type": "related"
+         }
+        ],
+        "feedback_url": "https://pretalx.fosdem.org/fosdem-2027/talk/U8J8MX/feedback/",
+        "origin_url": "https://pretalx.fosdem.org/fosdem-2027/talk/U8J8MX/",
+        "attachments": []
+       }
+      ],
+      "h1302": [
+       {
+        "guid": "6e812960-b443-506f-965f-012f3d3aceb3",
+        "code": "FNZEMY",
+        "id": 11396,
+        "logo": "https://pretalx.fosdem.org/media/fosdem-2027/submissions/FNZEMY/CrashSight_FOSDEM_A_5oxYajv.png",
+        "date": "2027-01-30T13:45:00+01:00",
+        "start": "13:45",
+        "duration": "00:30",
+        "room": "h1302",
+        "slug": "fosdem-2027-11396-crashsight-privacy-bounded-crash-diagnostics-with-ebpf",
+        "url": "https://pretalx.fosdem.org/fosdem-2027/talk/FNZEMY/",
+        "title": "CrashSight: Privacy-Bounded Crash Diagnostics with eBPF",
+        "subtitle": "",
+        "track": "eBPF",
+        "type": "Talk",
+        "language": "en",
+        "abstract": "Diagnosing crashes across large software fleets requires balancing diagnostic value against reliability, privacy, and resource overhead. This challenge is acute for lightweight security agents running across millions of endpoints, including production servers, where a crash can indicate a fleet-wide regression. Common approaches leave gaps: core dumps preserve extensive process state but may be too costly or sensitive for production endpoints; in-process handlers depend on the failing process; and external collectors may be unavailable at failure time. We introduce CrashSight, a lightweight, pluggable eBPF-based mechanism that collects compact, privacy-bounded crash fingerprints from kernel-observed events. It complements full root-cause analysis by grouping recurring failures and identifying when deeper investigation is warranted. Its key contribution is a device-to-cloud pipeline that captures evidence independently of the failing process and correlates failures across a fleet. We will cover the implementation details of the solution, including fatal-signal and multithread capture, privacy and resource controls, durable delivery, cloud correlation, and what we learned from running CrashSight across a large fleet. CrashSight records the affected thread\u2019s stack when a default-fatal signal is delivered. During teardown, a bounded number of sibling threads may record their stacks, providing potentially partial multithread context without sampling or process suspension. Cgroup scoping and thread and frame limits constrain collection before stack walking. Frames are reduced to ELF build identifiers and module-relative offsets; raw addresses, registers, process memory, and filesystem paths are not retained. Pinned maps preserve bounded records across agent restarts until durable storage is acknowledged, while live streaming provides a low-latency path. Deployed in production, CrashSight reuses existing agent infrastructure and correlates failures in the cloud to support early regression detection and safe deployment decisions. Although motivated by security agents, the same eBPF pattern applies to observability, backup, and other always-on software that requires bounded, failure-independent crash diagnostics.",
+        "description": null,
+        "recording_license": "",
+        "do_not_record": false,
+        "persons": [
+         {
+          "code": "HKFSQY",
+          "name": "Ankit Garg",
+          "avatar": null,
+          "biography": null,
+          "public_name": "Ankit Garg",
+          "guid": "c86823b1-cb1f-5919-a814-490de04bb1b3",
+          "url": "https://pretalx.fosdem.org/fosdem-2027/speaker/HKFSQY/"
+         },
+         {
+          "code": "RY7HQP",
+          "name": "Avinash Jha",
+          "avatar": null,
+          "biography": null,
+          "public_name": "Avinash Jha",
+          "guid": "81bb94d8-9c87-542b-85d2-0d2da6ebb1b0",
+          "url": "https://pretalx.fosdem.org/fosdem-2027/speaker/RY7HQP/"
+         },
+         {
+          "code": "TYPBQB",
+          "name": "Hridam Palwe",
+          "avatar": null,
+          "biography": null,
+          "public_name": "Hridam Palwe",
+          "guid": "78b9018f-3895-5835-9d65-7c748fb2064a",
+          "url": "https://pretalx.fosdem.org/fosdem-2027/speaker/TYPBQB/"
+         },
+         {
+          "code": "CFSSEM",
+          "name": "Zeeshan Akhter",
+          "avatar": null,
+          "biography": null,
+          "public_name": "Zeeshan Akhter",
+          "guid": "444dcbd4-03ed-5156-9f4b-4e600fc9c151",
+          "url": "https://pretalx.fosdem.org/fosdem-2027/speaker/CFSSEM/"
+         }
+        ],
+        "links": [
+         {
+          "title": "Source Code",
+          "url": "https://github.com/gargank07/crashsight/",
+          "type": "related"
+         }
+        ],
+        "feedback_url": "https://pretalx.fosdem.org/fosdem-2027/talk/FNZEMY/feedback/",
+        "origin_url": "https://pretalx.fosdem.org/fosdem-2027/talk/FNZEMY/",
+        "attachments": [
+         {
+          "title": "Source Code Attached",
+          "url": "/media/fosdem-2027/submissions/FNZEMY/resources/crashsigh_nm0INtz.zip",
+          "type": "related"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "index": 2,
+     "date": "2027-01-31",
+     "day_start": "2027-01-31T04:00:00+01:00",
+     "day_end": "2027-02-01T03:59:00+01:00",
+     "rooms": {}
+    }
+   ],
+   "fringe": []
+  }
+ }
+}

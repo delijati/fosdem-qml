@@ -16,23 +16,23 @@ msgstr ""
 "Content-Type: text/plain; charset=CHARSET\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-#: ../src/Main.qml:130
+#: ../src/Main.qml:134
 msgid "Error"
 msgstr ""
 
-#: ../src/Main.qml:131
+#: ../src/Main.qml:135
 msgid "Something went wrong: %1"
 msgstr ""
 
-#: ../src/Main.qml:151
+#: ../src/Main.qml:155
 msgid "Hide details"
 msgstr ""
 
-#: ../src/Main.qml:151
+#: ../src/Main.qml:155
 msgid "Details"
 msgstr ""
 
-#: ../src/Main.qml:157
+#: ../src/Main.qml:161
 msgid "Close"
 msgstr ""
 
@@ -112,19 +112,19 @@ msgstr ""
 msgid "Empty database"
 msgstr ""
 
-#: ../src/ui/DownloadDialog.qml:8 ../src/ui/DownloadDialog.qml:49
+#: ../src/ui/DownloadDialog.qml:8 ../src/ui/DownloadDialog.qml:57
 msgid "Download"
 msgstr ""
 
 #: ../src/ui/DownloadDialog.qml:9
-msgid "Url of Fosdem Pentabarf XML:"
+msgid "Schedule URL (pretalx JSON or Pentabarf XML):"
 msgstr ""
 
-#: ../src/ui/DownloadDialog.qml:35
+#: ../src/ui/DownloadDialog.qml:43
 msgid "Download failed: %1"
 msgstr ""
 
-#: ../src/ui/DownloadDialog.qml:75
+#: ../src/ui/DownloadDialog.qml:84
 msgid "Cancel"
 msgstr ""
 

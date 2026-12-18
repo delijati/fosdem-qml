@@ -272,8 +272,10 @@ Item {
                 shot("08c-error-details");
                 PopupUtils.close(root.errorDialog);
             }),
+            after(function() { app.load_schedule(false); }),
             after(function() {
-                app.load_schedule(false);
+                var field = find(downloadDialog(), function(o) { return o.objectName === "downloadUrl"; }, 0);
+                expect("dialog suggests pretalx JSON", /^https:\/\/pretalx\.fosdem\.org\/fosdem-\d{4}\/p\/schedule\.json$/.test(field.text), true);
                 download("file:///repo/tests/data/missing.xml");
             }),
             after(function() {
@@ -373,6 +375,17 @@ Item {
                 var list = find(page, function(o) { return o.section !== undefined && o.model === page.model; }, 0);
                 expect("agenda grouped by day", list.section.property, "day");
                 shot("13-agenda");
+            }),
+            after(function() {
+                app.load_schedule(false);
+                download("http://127.0.0.1:18765/fosdem2027-sample.json");
+            }),
+            after(function() {}),
+            after(function() {}),
+            after(function() {
+                expect("dialog closed after JSON download", downloadDialog(), null);
+                expect("days from JSON", root.daysPage.dayModel.count, 1);
+                expect("JSON day", root.daysPage.dayModel.get(0).date, "2027-01-30");
             }),
         ];
         tick.interval = 2500;

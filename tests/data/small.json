@@ -1,0 +1,276 @@
+{
+ "$schema": "https://c3voc.de/schedule/schema.json",
+ "generator": {
+  "name": "pretalx",
+  "version": "2025.1.0"
+ },
+ "schedule": {
+  "url": "https://pretalx.fosdem.org/fosdem-2025/schedule/",
+  "version": "test",
+  "base_url": "https://pretalx.fosdem.org",
+  "conference": {
+   "acronym": "fosdem-2025",
+   "title": "FOSDEM 2025",
+   "start": "2025-02-01",
+   "end": "2025-02-02",
+   "daysCount": 2,
+   "timeslot_duration": "00:05",
+   "time_zone_name": "Europe/Brussels",
+   "colors": {
+    "primary": "#a91991"
+   },
+   "rooms": [
+    {
+     "name": "janson",
+     "slug": "janson",
+     "guid": "g-janson",
+     "description": "Janson",
+     "capacity": 100
+    },
+    {
+     "name": "ub2252a",
+     "slug": "ub2252a",
+     "guid": "g-ub2252a",
+     "description": "UB2.252A (Lameere)",
+     "capacity": 100
+    }
+   ],
+   "tracks": [],
+   "days": [
+    {
+     "index": 1,
+     "date": "2025-02-01",
+     "day_start": "2025-02-01T09:00:00+01:00",
+     "day_end": "2025-02-02T03:00:00+01:00",
+     "rooms": {
+      "janson": [
+       {
+        "guid": "g-100",
+        "code": "C100",
+        "id": 100,
+        "logo": null,
+        "date": "2025-02-01T09:30:00+01:00",
+        "start": "09:30",
+        "duration": "00:20",
+        "room": "janson",
+        "slug": "fosdem-2025-100-welcome",
+        "url": "https://fosdem.org/2025/schedule/event/fosdem-2025-100-welcome/",
+        "title": "Welcome to FOSDEM 2025",
+        "subtitle": "",
+        "track": "Keynotes",
+        "type": "keynote",
+        "language": "en",
+        "abstract": "<p>FOSDEM welcome and opening talk.</p>",
+        "description": null,
+        "persons": [
+         {
+          "code": "P2",
+          "name": "FOSDEM Staff",
+          "public_name": "FOSDEM Staff",
+          "avatar": null,
+          "biography": null,
+          "guid": "p2",
+          "url": ""
+         },
+         {
+          "code": "P3",
+          "name": "Jane Speaker",
+          "public_name": "Jane Speaker",
+          "avatar": null,
+          "biography": null,
+          "guid": "p3",
+          "url": ""
+         }
+        ],
+        "links": [
+         {
+          "title": "Video recording (MP4)",
+          "url": "https://video.fosdem.org/2025/janson/fosdem-2025-100-welcome.mp4",
+          "type": "related"
+         },
+         {
+          "title": "Chat room(web)",
+          "url": "https://chat.fosdem.org/#/room/#2025-keynote:fosdem.org",
+          "type": "related"
+         },
+         {
+          "title": "Submit Feedback",
+          "url": "https://pretalx.fosdem.org/fosdem-2025/talk/AAA/feedback/",
+          "type": "related"
+         }
+        ],
+        "feedback_url": "https://pretalx.fosdem.org/fosdem-2025/talk/AAA/feedback/",
+        "origin_url": "https://fosdem.org/2025/schedule/event/fosdem-2025-100-welcome/",
+        "attachments": [
+         {
+          "title": "Talk slides",
+          "url": "https://fosdem.org/2025/events/attachments/100/slides.pdf",
+          "type": "related"
+         }
+        ]
+       },
+       {
+        "guid": "g-101",
+        "code": "C101",
+        "id": 101,
+        "logo": null,
+        "date": "2025-02-01T10:00:00+01:00",
+        "start": "10:00",
+        "duration": "00:50",
+        "room": "janson",
+        "slug": "fosdem-2025-101-creative-coding",
+        "url": "https://fosdem.org/2025/schedule/event/fosdem-2025-101-creative-coding/",
+        "title": "Program to Learn: The Power of Creative Coding",
+        "subtitle": "Sub 101",
+        "track": "Keynotes",
+        "type": "keynote",
+        "language": "en",
+        "abstract": "<p>Creative coding abstract.</p>",
+        "description": "<p>Longer description.</p>",
+        "persons": [
+         {
+          "code": "P4",
+          "name": "Bob Coder",
+          "public_name": "Bob Coder",
+          "avatar": null,
+          "biography": null,
+          "guid": "p4",
+          "url": ""
+         }
+        ],
+        "links": [],
+        "feedback_url": null,
+        "origin_url": "https://fosdem.org/2025/schedule/event/fosdem-2025-101-creative-coding/",
+        "attachments": []
+       }
+      ],
+      "ub2252a": [
+       {
+        "guid": "g-200",
+        "code": "C200",
+        "id": 200,
+        "logo": null,
+        "date": "2025-02-01T10:00:00+01:00",
+        "start": "10:00",
+        "duration": "00:30",
+        "room": "ub2252a",
+        "slug": "fosdem-2025-200-python-typing",
+        "url": "https://fosdem.org/2025/schedule/event/fosdem-2025-200-python-typing/",
+        "title": "Python typing in practice",
+        "subtitle": "",
+        "track": "Python",
+        "type": "devroom",
+        "language": "en",
+        "abstract": "<p>Types for everyone.</p>",
+        "description": null,
+        "persons": [
+         {
+          "code": "P5",
+          "name": "Alice Pythonista",
+          "public_name": "Alice Pythonista",
+          "avatar": null,
+          "biography": null,
+          "guid": "p5",
+          "url": ""
+         }
+        ],
+        "links": [],
+        "feedback_url": null,
+        "origin_url": "https://fosdem.org/2025/schedule/event/fosdem-2025-200-python-typing/",
+        "attachments": []
+       },
+       {
+        "guid": "g-201",
+        "code": "C201",
+        "id": 201,
+        "logo": null,
+        "date": "2025-02-01T10:30:00+01:00",
+        "start": "10:30",
+        "duration": "00:30",
+        "room": "ub2252a",
+        "slug": "fosdem-2025-201-asyncio",
+        "url": "https://fosdem.org/2025/schedule/event/fosdem-2025-201-asyncio/",
+        "title": "asyncio deep dive",
+        "subtitle": "",
+        "track": "Python",
+        "type": "devroom",
+        "language": "en",
+        "abstract": "<p>Event loops.</p>",
+        "description": null,
+        "persons": [
+         {
+          "code": "P5",
+          "name": "Alice Pythonista",
+          "public_name": "Alice Pythonista",
+          "avatar": null,
+          "biography": null,
+          "guid": "p5",
+          "url": ""
+         },
+         {
+          "code": "P6",
+          "name": "Carl Async",
+          "public_name": "Carl Async",
+          "avatar": null,
+          "biography": null,
+          "guid": "p6",
+          "url": ""
+         }
+        ],
+        "links": [],
+        "feedback_url": null,
+        "origin_url": "https://fosdem.org/2025/schedule/event/fosdem-2025-201-asyncio/",
+        "attachments": []
+       }
+      ]
+     }
+    },
+    {
+     "index": 2,
+     "date": "2025-02-02",
+     "day_start": "2025-02-02T09:00:00+01:00",
+     "day_end": "2025-02-03T03:00:00+01:00",
+     "rooms": {
+      "janson": [
+       {
+        "guid": "g-400",
+        "code": "C400",
+        "id": 400,
+        "logo": null,
+        "date": "2025-02-02T17:00:00+01:00",
+        "start": "17:00",
+        "duration": "00:30",
+        "room": "janson",
+        "slug": "fosdem-2025-400-closing",
+        "url": "https://fosdem.org/2025/schedule/event/fosdem-2025-400-closing/",
+        "title": "Closing FOSDEM 2025",
+        "subtitle": "",
+        "track": "Keynotes",
+        "type": "keynote",
+        "language": "en",
+        "abstract": "<p>Goodbye.</p>",
+        "description": null,
+        "persons": [
+         {
+          "code": "P2",
+          "name": "FOSDEM Staff",
+          "public_name": "FOSDEM Staff",
+          "avatar": null,
+          "biography": null,
+          "guid": "p2",
+          "url": ""
+         }
+        ],
+        "links": [],
+        "feedback_url": null,
+        "origin_url": "https://fosdem.org/2025/schedule/event/fosdem-2025-400-closing/",
+        "attachments": []
+       }
+      ]
+     }
+    }
+   ],
+   "fringe": []
+  }
+ }
+}

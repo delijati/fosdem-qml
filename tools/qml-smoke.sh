@@ -22,6 +22,7 @@ docker run --rm --network host \
         # one-day schedule for the cancel step
         python3 -c "import re,sys; s=open(sys.argv[1]).read(); open(sys.argv[2],\"w\").write(re.sub(r\"<day index=.2.*?</day>\", \"\", s, flags=re.S))" \
             /repo/tests/data/small.xml /tmp/one-day.xml
+        cp /repo/tests/data/fosdem2027-sample.json /tmp/
         python3 /repo/tests/qml/slow_server.py /tmp 18765 &
         cd /repo
         timeout 90 xvfb-run -a -s "-screen 0 1024x768x24" \

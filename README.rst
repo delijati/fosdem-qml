@@ -5,8 +5,17 @@ Fosdem Schedule
    :target: https://github.com/delijati/fosdem-qml/actions/workflows/ci.yml
 
 FOSDEM schedule app for Ubuntu Touch 24.04, written in Python and QML. The
-schedule is downloaded once and works offline. It should also work with other
-conferences that publish a ``Pentabarf`` XML schedule.
+schedule is downloaded once and works offline.
+
+The app reads two schedule formats:
+
+- pretalx JSON (``https://pretalx.fosdem.org/fosdem-<year>/p/schedule.json``).
+  This is the default in the download dialog.
+- Pentabarf XML (``https://fosdem.org/<year>/schedule/xml``). The app uses it
+  when the JSON download fails.
+
+Other conferences that publish one of these formats should work too: enter
+their URL in the download dialog.
 
 Features
 --------

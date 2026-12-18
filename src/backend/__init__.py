@@ -1,10 +1,12 @@
 import datetime
+import json
 import math
 import os
 import types
 import pyotherside
 import xml.etree.ElementTree as ET
 
+from urllib.parse import urljoin
 from urllib.request import urlopen
 from backend import db
 from backend.config import FILENAME
@@ -89,10 +91,10 @@ def parse_links(event):
     ]
 
 
-def import_schedule(stamp):
-    tree = ET.parse(FILENAME)
+def parse_xml_schedule(path):
+    """(meta, events, links) of a Pentabarf XML schedule."""
+    tree = ET.parse(path)
     meta = {c.tag: c.text or "" for c in tree.findall("./conference/*")}
-    meta["source_stamp"] = stamp
     events = []
     links = []
     for day_elem in tree.findall("./day"):
@@ -104,6 +106,91 @@ def import_schedule(stamp):
                 if event_data is not None:
                     events.append(event_data)
                     links.extend(parse_links(event))
+    return meta, events, links
+
+
+def parse_json_event(event, day, room):
+    """Row for db.EVENT_COLUMNS from a pretalx JSON event; None without start."""
+    start = event.get("start") or ""
+    duration = event.get("duration") or ""
+    if not start or not duration:
+        return None
+    hours, minutes = duration.split(":")[:2]
+    if event.get("date"):
+        datetime_start = datetime.datetime.fromisoformat(event["date"])
+    else:
+        datetime_start = datetime.datetime.strptime(f"{day} {start}", "%Y-%m-%d %H:%M")
+    datetime_end = datetime_start + datetime.timedelta(hours=int(hours), minutes=int(minutes))
+    persons = ", ".join(
+        p.get("public_name") or p.get("name") or "" for p in event.get("persons") or [])
+    return {
+        "id": int(event["id"]),
+        "day": day,
+        "start": start,
+        "end": datetime_end.strftime("%H:%M"),
+        "datetime_start": datetime_start.isoformat(),
+        "datetime_end": datetime_end.isoformat(),
+        "room": room,
+        "title": event.get("title") or "",
+        "subtitle": event.get("subtitle") or "",
+        "track": event.get("track") or "",
+        "abstract": event.get("abstract") or "",
+        "description": event.get("description") or "",
+        "persons": persons,
+        "url": event.get("url") or "",
+        "feedback_url": event.get("feedback_url") or "",
+        "type": event.get("type") or "",
+        "language": event.get("language") or "",
+    }
+
+
+def parse_json_schedule(path):
+    """(meta, events, links) of a pretalx schedule.json (c3voc schema)."""
+    with open(path, encoding="utf-8") as f:
+        schedule = json.load(f)["schedule"]
+    conference = schedule["conference"]
+    base_url = schedule.get("base_url") or ""
+    meta = {
+        key: str(conference.get(key) or "")
+        for key in ("acronym", "title", "start", "end", "time_zone_name")
+    }
+    meta["base_url"] = base_url
+    # events name their room by "name"; the app shows "description" ("Janson")
+    room_names = {
+        r["name"]: r.get("description") or r["name"] for r in conference.get("rooms") or []}
+    events = []
+    links = []
+    for day in conference.get("days") or []:
+        for room_key, room_events in (day.get("rooms") or {}).items():
+            for event in room_events:
+                room = room_names.get(event.get("room") or room_key, room_key)
+                event_data = parse_json_event(event, day["date"], room)
+                if event_data is None:
+                    continue
+                events.append(event_data)
+                items = [("attachment", a) for a in event.get("attachments") or []]
+                items += [("link", link) for link in event.get("links") or []]
+                links.extend(
+                    (event_data["id"], position, kind, (item.get("title") or "").strip(),
+                     urljoin(base_url, item["url"]))
+                    for position, (kind, item) in enumerate(items)
+                    if item.get("url"))
+    return meta, events, links
+
+
+def is_json_file(path):
+    """True if the file starts with "{" (pretalx JSON), else XML is assumed."""
+    with open(path, "rb") as f:
+        return f.read(64).lstrip().startswith(b"{")
+
+
+def import_schedule(stamp):
+    # the schedule file keeps its old name; it holds XML or JSON
+    if is_json_file(FILENAME):
+        meta, events, links = parse_json_schedule(FILENAME)
+    else:
+        meta, events, links = parse_xml_schedule(FILENAME)
+    meta["source_stamp"] = stamp
     db.replace_schedule(meta, events, links)
 
 
@@ -319,7 +406,18 @@ def mark_fake_favorites():
 
 
 def check_schedule(path):
-    """Error message if path is not a usable Pentabarf schedule, else ""."""
+    """Error message if path is not a usable schedule (Pentabarf XML or
+    pretalx JSON), else ""."""
+    if is_json_file(path):
+        try:
+            with open(path, encoding="utf-8") as f:
+                data = json.load(f)
+        except ValueError as e:
+            return "invalid JSON (%s)" % e
+        conference = (data.get("schedule") or {}).get("conference") or {}
+        if not isinstance(conference.get("days"), list):
+            return "not a pretalx schedule"
+        return ""
     try:
         root = ET.parse(path).getroot()
     except ET.ParseError as e:
@@ -343,9 +441,35 @@ def fetch(url, target):
                 pyotherside.send("on-progress", min(99, done * 100 // total))
 
 
-def download_file(url):
+def fosdem_year(today=None):
+    """Year of the next FOSDEM: from September on, the schedule of next
+    February is the one to download."""
+    today = today or datetime.date.today()
+    return today.year + 1 if today.month >= 9 else today.year
+
+
+def default_schedule_urls(year=None):
+    """FOSDEM schedule URLs to try in order: pretalx JSON, then Pentabarf XML."""
+    year = year or fosdem_year()
+    return [
+        "https://pretalx.fosdem.org/fosdem-%d/p/schedule.json" % year,
+        "https://fosdem.org/%d/schedule/xml" % year,
+    ]
+
+
+def download_one(url, part):
+    """Download url into part; error message or ""."""
+    try:
+        fetch(url, part)
+        return check_schedule(part)
+    except (OSError, ValueError) as e:
+        return str(getattr(e, "reason", None) or e)
+
+
+def download_file(url, fallback_url=""):
     """Download into a temp file and replace the schedule only if it is valid.
 
+    If url fails and fallback_url is given, fallback_url is tried.
     Returns "" on success, else a short error message; the old schedule stays.
     """
     create_path(FILENAME)
@@ -356,11 +480,10 @@ def download_file(url):
         return ""
 
     part = FILENAME + ".part"
-    try:
-        fetch(url, part)
-        error = check_schedule(part)
-    except (OSError, ValueError) as e:
-        error = str(getattr(e, "reason", None) or e)
+    error = download_one(url, part)
+    if error and fallback_url:
+        fallback_error = download_one(fallback_url, part)
+        error = "" if not fallback_error else "%s; %s" % (error, fallback_error)
 
     if error:
         if os.path.exists(part):

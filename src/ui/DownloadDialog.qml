@@ -6,12 +6,24 @@ Component {
     Dialog {
         id: dialog
         title: i18n.tr("Download")
-        text: i18n.tr("Url of Fosdem Pentabarf XML:")
+        text: i18n.tr("Schedule URL (pretalx JSON or Pentabarf XML):")
 
         property real value: 0.0
         property bool progress_visible: false
         property string error: ""
         property bool busy: false
+        // [JSON, XML] of the next FOSDEM; the XML is tried when the JSON
+        // fails, unless the URL was changed
+        property var defaultUrls: []
+
+        Component.onCompleted: {
+            py.call("backend.default_schedule_urls", [], function(urls) {
+                dialog.defaultUrls = urls;
+                if (url.text === "") {
+                    url.text = urls[0];
+                }
+            });
+        }
 
         Component.onDestruction: {
             if (download_dialog.current === dialog) {
@@ -22,10 +34,6 @@ Component {
         TextField {
             id: url
             objectName: "downloadUrl"
-            text: {
-                var year = new Date().getFullYear();
-                return "https://fosdem.org/" + year + "/schedule/xml"
-            }
             width: parent.width
             onAccepted: downloadButton.clicked();
         }
@@ -64,7 +72,8 @@ Component {
                 // objects the callback needs in local variables
                 var main = mainView;
                 var self = dialog;
-                py.call("backend.download_file", [url.text], function(error) {
+                var fallback = url.text === dialog.defaultUrls[0] ? dialog.defaultUrls[1] : "";
+                py.call("backend.download_file", [url.text, fallback], function(error) {
                     main.download_end(self, error);
                 });
             }
